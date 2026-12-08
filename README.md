@@ -34,6 +34,7 @@
 | [0035-search-insert-position](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0075-sort-colors) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0169-majority-element) |
@@ -103,6 +104,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -158,6 +160,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -173,4 +176,9 @@
 | ------- |
 | [0100-same-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0101-symmetric-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
