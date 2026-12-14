@@ -9,6 +9,7 @@
 | [0013-roman-to-integer](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0189-rotate-array) |
 | [1903-largest-odd-number-in-string](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/1903-largest-odd-number-in-string) |
@@ -35,6 +36,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sriharireddy-techy/Leetcode-solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
